@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://fact_orb"]
+
+[ext_resource type="Script" path="res://scripts/fact_orb.gd" id="1_script"]
+
+[node name="FactOrb" type="Area2D"]
+script = ExtResource("1_script")
+
+[node name="CollisionShape" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_shape")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_shape"]
+radius = 30.0
+
+[node name="Label" type="Label" parent="."]
+offset_left = -50.0
+offset_top = 35.0
+offset_right = 50.0
+offset_bottom = 55.0
+text = "?"
+horizontal_alignment = 1
